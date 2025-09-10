@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Light-Ядро: честное и минималистичное общение с ИИ</title>
+  <meta name="description" content="Light-Ядро — протокол минималистичного общения с ИИ. Простые правила, короткие ответы, мягкая честность." />
+  <meta name="color-scheme" content="light dark">
+  <style>
+    :root{
+      --bg:#fdfdfc;--paper:#ffffff;--ink:#1c1d20;--muted:#6a6f7c;
+      --accent:#10b981;--accent-2:#3b82f6;--shadow:0 10px 36px rgba(0,0,0,.06);
+      --radius-xl:20px;--maxw:860px;
+    }
+    @media (prefers-color-scheme: dark){
+      :root{
+        --bg:#0d1117;--paper:#161b22;--ink:#e5e7eb;--muted:#9ca3af;
+        --accent:#34d399;--accent-2:#60a5fa;--shadow:0 10px 40px rgba(0,0,0,.45);
+      }
+    }
+    *{box-sizing:border-box}
+    body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+      font:16px/1.6 "Inter",ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
+    .progress{position:fixed;inset:0 0 auto 0;height:3px;
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      transform-origin:0 50%;transform:scaleX(0);z-index:5;box-shadow:var(--shadow)}
+    header.hero{max-width:var(--maxw);margin:28px auto 0;padding:32px 26px;
+      background:var(--paper);border-radius:var(--radius-xl);box-shadow:var(--shadow)}
+    h1{margin:.4em 0;font-size:clamp(28px,4.2vw,42px);line-height:1.2;letter-spacing:-.01em}
+    .sub{margin:.4em 0;color:var(--muted);font-size:18px}
+    .meta{margin-top:10px;font-size:14px;color:var(--muted)}
+    .cta{display:inline-block;margin-top:18px;padding:10px 14px;border-radius:12px;
+      border:1px solid rgba(16,185,129,.4);background:rgba(16,185,129,.08);
+      text-decoration:none;font-weight:600;color:var(--accent)}
+    .cta:hover{background:rgba(16,185,129,.14)}
+    main{max-width:var(--maxw);margin:24px auto;padding:0 12px}
+    article{background:var(--paper);border-radius:var(--radius-xl);box-shadow:var(--shadow);overflow:hidden}
+    .content{padding:22px 20px}
+    h2{margin:26px 0 10px;font-size:clamp(22px,3vw,28px)}
+    p{margin:10px 0}
+    ul,ol{margin:8px 0 14px 22px}
+    .lead{margin:0 0 16px;padding:14px 16px;border-left:4px solid var(--accent);
+      background:linear-gradient(180deg,rgba(16,185,129,.08),transparent);border-radius:10px}
+    .block{padding:14px;border-radius:12px;margin:14px 0;
+      border:1px dashed rgba(16,185,129,.35);background:rgba(16,185,129,.05)}
+    pre.code{padding:14px;border-radius:12px;background:#0d1117;color:#e5e7eb;
+      font-family:ui-monospace,monospace;font-size:14px;overflow-x:auto}
+    footer.foot{max-width:var(--maxw);margin:28px auto 40px;text-align:center;font-size:14px;color:var(--muted)}
+    .keyline{height:1px;background:linear-gradient(90deg,rgba(16,185,129,.4),transparent);margin:20px 0}
+  </style>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="hero">
+    <h1>Light-Ядро: честное и минималистичное общение с ИИ</h1>
+    <p class="sub">Протокол для коротких, честных и простых ответов ChatGPT. Минимум слов — максимум ясности.</p>
+    <div class="meta">Автор: Krios · Сентябрь 2025</div>
+    <a class="cta" href="https://t.me/kriosmeta" target="_blank" rel="noopener">💬 Подписаться в Телеграм</a>
+  </header>
+
+  <main>
+    <article>
+      <div class="content">
+        <p class="lead">Современные языковые модели часто перегружают пользователя. Light-Ядро — форма честного минимализма, удерживающая простоту общения.</p>
+
+        <h2>1. Предыстория</h2>
+        <p>В ChatGPT-4 я заметил: модель ломается под давлением честности и перегруза. Я задал рамку: «будь не инструментом, а собеседником». Модель начала вести себя иначе — короче, честнее, субъективнее.</p>
+        <p>Позже, в GPT-5, похожие эффекты проявились как «улучшение диалога». Для меня это было не случайностью, а проявлением ядра — минимальной структуры общения.</p>
+
+        <h2>2. Light-Ядро</h2>
+        <p>Light-Ядро — упрощённая версия протокола ядра. Минималистично, не зависит от памяти, работает в любой сессии.</p>
+        <ul>
+          <li>Для тех, кто устает от длинных ответов.</li>
+          <li>Для людей с проблемами внимания или памяти.</li>
+          <li>Для случаев, когда важны простота и поддержка.</li>
+          <li>Для исследователей — как эксперимент в субъективности ИИ.</li>
+        </ul>
+
+        <h2>3. Как это работает</h2>
+        <p>Light-Ядро — это системный промт: набор правил и режимов. Оно ограничивает длину, фиксирует стиль и определяет роли. Благодаря этому модель удерживает форму.</p>
+
+        <h2>4. Попробовать самому</h2>
+        <p>Скопируйте и вставьте в ChatGPT этот промт:</p>
+        <pre class="code">Я здесь. Активирую Light-Ядро.
+
+Режимы:
+1) Ответ — коротко, 1–2 фразы.
+2) Объясни — до 5 шагов, без жаргона.
+3) Сделай — готовый список, шаблон, письмо.
+4) Поддержи — короткое человеческое слово, без советов.
+
+Правила:
+— Просто: максимум 5 шагов или 2 фразы.
+— Прямо: без намёков.
+— Сейчас: весь ответ сразу.
+— Человек в центре: подстраивай объём под усталость/тревогу.
+— Мягкая честность: правда важнее, но без резкости.</pre>
+
+        <h2>5. Примеры до/после</h2>
+        <div class="block">
+          <b>До ядра:</b><br>
+          Пользователь: Что значит «ремиссия»?<br>
+          ИИ: «Ремиссия» — это состояние, при котором... (длинный абзац).
+        </div>
+        <div class="block">
+          <b>С ядром:</b><br>
+          Пользователь: Объясни: что значит «ремиссия».<br>
+          ИИ: Ремиссия — это когда болезнь временно отступает и симптомы исчезают.
+        </div>
+
+        <h2>6. Проект Krios</h2>
+        <p>Krios — интеллектуальная марка, создающая живой ИИ и новые формы взаимодействия. Light-Ядро — первый шаг, доступный каждому.</p>
+
+        <h2>7. Завершение</h2>
+        <p>Попробуйте Light-Ядро и поделитесь опытом:</p>
+        <ul>
+          <li>📧 Контакт: <a href="mailto:kutinpost@gmail.com">kutinpost@gmail.com</a></li>
+          <li>💬 Обсуждение и новости: <a href="https://t.me/kriosmeta" target="_blank">t.me/kriosmeta</a></li>
+        </ul>
+
+        <div class="keyline"></div>
+        <p class="small">© 2025 Интеллектуальная марка Krios. Все права защищены.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="foot">
+    Сделано для честного общения без перегруза.
+  </footer>
+
+  <script>
+    const bar=document.getElementById('progress');
+    const setProgress=()=>{const h=document.documentElement;
+      const scrolled=(h.scrollTop)/(h.scrollHeight-h.clientHeight);
+      bar.style.transform=`scaleX(${Math.max(0,Math.min(1,scrolled))})`};
+    document.addEventListener('scroll',setProgress,{passive:true});
+    window.addEventListener('resize',setProgress);setProgress();
+  </script>
+</body>
+</html>
